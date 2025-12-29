@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+firmware/build/
+firmware/.pio/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ESP-IDF
+sdkconfig
+sdkconfig.old
+dependencies.lock
+
+# Backups
+*.bak
+*-backups/
+*.lck
+
+# Secrets
+secrets.h
+api_keys.h
+*.env
+.env.local
+
+# Audio cache
+*.mp3~
+*.ogg~
