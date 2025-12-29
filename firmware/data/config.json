@@ -1,0 +1,32 @@
+{
+  "device": {
+    "name": "PidginTranslator",
+    "version": "1.0.0",
+    "language": "en",
+    "volume": 70,
+    "brightness": 80,
+    "auto_sleep": 300
+  },
+  "audio": {
+    "sample_rate": 44100,
+    "bit_depth": 16,
+    "speaker_gain": 15
+  },
+  "wifi": {
+    "auto_connect": false,
+    "timeout": 10000,
+    "retry_count": 3
+  },
+  "yarngpt": {
+    "api_url": "https://api.yarngpt.ai/v1/translate",
+    "timeout": 15000,
+    "cache_enabled": true,
+    "max_cache_size": 100
+  },
+  "ui": {
+    "theme": "light",
+    "font_size": "medium",
+    "show_cultural_notes": true,
+    "haptic_feedback": true
+  }
+}

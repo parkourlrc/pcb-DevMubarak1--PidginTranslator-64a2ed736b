@@ -1,14 +1,21 @@
-# Byte-compiled / optimized / DLL files
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
-
-# Build artifacts
-build/
-dist/
+*.pyc
+.pytest_cache/
 *.egg-info/
-firmware/build/
+dist/
+build/
+
+# PlatformIO / ESP-IDF
 firmware/.pio/
+firmware/build/
+firmware/.vscode/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+managed_components/
 
 # IDE
 .vscode/
@@ -16,27 +23,83 @@ firmware/.pio/
 *.swp
 *.swo
 *~
+*.code-workspace
 
 # OS
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# ESP-IDF
-sdkconfig
-sdkconfig.old
-dependencies.lock
-
-# Backups
-*.bak
+# KiCAD
+*.kicad_pcb-bak
 *-backups/
 *.lck
+~*.kicad_*
+fp-info-cache
+*.kicad_prl
 
-# Secrets
+# 3D Modeling
+*.3mf
+*.gcode
+*.obj~
+
+# Secrets & API Keys
 secrets.h
+**/secrets.h
 api_keys.h
 *.env
-.env.local
+.env.*
+!.env.example
 
-# Audio cache
+# Audio Cache & Temp
 *.mp3~
 *.ogg~
+audio_cache/
+temp_audio/
+
+# Documentation temp files
+*.md~
+*.tmp
+
+# Build outputs (keep source, ignore compiled)
+*.bin
+*.hex
+*.elf
+*.map
+
+# Node modules (if any web tools)
+node_modules/
+package-lock.json
+
+# Logs
+*.log
+logs/
+
+# Test outputs
+test_results/
+coverage/
+.coverage
+
+# Database temp files
+*.db-journal
+*.db-wal
+*.db-shm
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Windows
+ehthumbs.db
+$RECYCLE.BIN/
+
+# Backup files
+*.backup
+*.old
+*_backup.*
+
+# Temporary upload files
+uploads/
+temp/
+tmp/
+

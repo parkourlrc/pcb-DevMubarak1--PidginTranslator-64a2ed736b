@@ -1,0 +1,137 @@
+{
+  "category": "emergency",
+  "description": "Critical phrases for emergencies and urgent situations",
+  "phrases": [
+    {
+      "id": 1,
+      "en": "Help me!",
+      "pcm": "Help! Help me!",
+      "yo": "E gba mi o!",
+      "ig": "Nyere m aka!",
+      "audio": {
+        "pcm": "/audio/emergency/help_me_pcm.mp3",
+        "yo": "/audio/emergency/help_me_yo.mp3",
+        "ig": "/audio/emergency/help_me_ig.mp3"
+      },
+      "priority": "critical"
+    },
+    {
+      "id": 2,
+      "en": "Call the police",
+      "pcm": "Call police!",
+      "yo": "Pe ọlọpa!",
+      "ig": "Kpọọ ndị uweojii!",
+      "audio": {
+        "pcm": "/audio/emergency/call_police_pcm.mp3",
+        "yo": "/audio/emergency/call_police_yo.mp3",
+        "ig": "/audio/emergency/call_police_ig.mp3"
+      },
+      "priority": "critical"
+    },
+    {
+      "id": 3,
+      "en": "I need a doctor",
+      "pcm": "I need dokita",
+      "yo": "Mo nilo dokita",
+      "ig": "Achọrọ m dọkịta",
+      "audio": {
+        "pcm": "/audio/emergency/need_doctor_pcm.mp3",
+        "yo": "/audio/emergency/need_doctor_yo.mp3",
+        "ig": "/audio/emergency/need_doctor_ig.mp3"
+      },
+      "priority": "critical"
+    },
+    {
+      "id": 4,
+      "en": "Where is the hospital?",
+      "pcm": "Where be hospital?",
+      "yo": "Nibo ni ile iwosan wa?",
+      "ig": "Ebee ka ụlọ ọgwụ dị?",
+      "audio": {
+        "pcm": "/audio/emergency/where_hospital_pcm.mp3",
+        "yo": "/audio/emergency/where_hospital_yo.mp3",
+        "ig": "/audio/emergency/where_hospital_ig.mp3"
+      },
+      "priority": "high"
+    },
+    {
+      "id": 5,
+      "en": "I am sick",
+      "pcm": "I dey sick",
+      "yo": "Mo ṣaisan",
+      "ig": "Anọ m ọrịa",
+      "audio": {
+        "pcm": "/audio/emergency/i_am_sick_pcm.mp3",
+        "yo": "/audio/emergency/i_am_sick_yo.mp3",
+        "ig": "/audio/emergency/i_am_sick_ig.mp3"
+      },
+      "priority": "high"
+    },
+    {
+      "id": 6,
+      "en": "Please help!",
+      "pcm": "Abeg help me!",
+      "yo": "Jọwọ e ran mi lọwọ!",
+      "ig": "Biko nyere m aka!",
+      "audio": {
+        "pcm": "/audio/emergency/please_help_pcm.mp3",
+        "yo": "/audio/emergency/please_help_yo.mp3",
+        "ig": "/audio/emergency/please_help_ig.mp3"
+      },
+      "priority": "critical"
+    },
+    {
+      "id": 7,
+      "en": "I lost my bag",
+      "pcm": "I don lost my bag",
+      "yo": "Mo ti pa apo mi nu",
+      "ig": "Akpa m efuola",
+      "audio": {
+        "pcm": "/audio/emergency/lost_bag_pcm.mp3",
+        "yo": "/audio/emergency/lost_bag_yo.mp3",
+        "ig": "/audio/emergency/lost_bag_ig.mp3"
+      },
+      "priority": "medium"
+    },
+    {
+      "id": 8,
+      "en": "Someone stole my phone",
+      "pcm": "Person thief my phone",
+      "yo": "Ẹnikan ji foonu mi",
+      "ig": "Mmadụ zuru ekwentị m",
+      "audio": {
+        "pcm": "/audio/emergency/stole_phone_pcm.mp3",
+        "yo": "/audio/emergency/stole_phone_yo.mp3",
+        "ig": "/audio/emergency/stole_phone_ig.mp3"
+      },
+      "priority": "high"
+    },
+    {
+      "id": 9,
+      "en": "Fire! Fire!",
+      "pcm": "Fire! Fire!",
+      "yo": "Ina! Ina!",
+      "ig": "Ọkụ! Ọkụ!",
+      "audio": {
+        "pcm": "/audio/emergency/fire_pcm.mp3",
+        "yo": "/audio/emergency/fire_yo.mp3",
+        "ig": "/audio/emergency/fire_ig.mp3"
+      },
+      "priority": "critical"
+    },
+    {
+      "id": 10,
+      "en": "Leave me alone",
+      "pcm": "Leave me alone!",
+      "yo": "Fi mi silẹ!",
+      "ig": "Hapụ m aka!",
+      "audio": {
+        "pcm": "/audio/emergency/leave_alone_pcm.mp3",
+        "yo": "/audio/emergency/leave_alone_yo.mp3",
+        "ig": "/audio/emergency/leave_alone_ig.mp3"
+      },
+      "priority": "high",
+      "context": "For unwanted harassment"
+    }
+  ]
+}

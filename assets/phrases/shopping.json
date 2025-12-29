@@ -1,0 +1,168 @@
+{
+  "category": "shopping",
+  "description": "Phrases for bargaining and shopping in Nigerian markets",
+  "phrases": [
+    {
+      "id": 1,
+      "en": "How much is this?",
+      "pcm": "How much be this?",
+      "yo": "Elo ni eleyi?",
+      "ig": "Ego ole ka nke a bụ?",
+      "audio": {
+        "pcm": "/audio/shopping/how_much_pcm.mp3",
+        "yo": "/audio/shopping/how_much_yo.mp3",
+        "ig": "/audio/shopping/how_much_ig.mp3"
+      },
+      "context": "Most common phrase in Nigerian markets"
+    },
+    {
+      "id": 2,
+      "en": "That is too expensive",
+      "pcm": "E too cost",
+      "yo": "O gbowolori ju",
+      "ig": "Ọ dị oke ọnụ",
+      "audio": {
+        "pcm": "/audio/shopping/too_expensive_pcm.mp3",
+        "yo": "/audio/shopping/too_expensive_yo.mp3",
+        "ig": "/audio/shopping/too_expensive_ig.mp3"
+      },
+      "context": "Use when bargaining"
+    },
+    {
+      "id": 3,
+      "en": "Please reduce the price",
+      "pcm": "Abeg reduce am small",
+      "yo": "Jowo din owo re ku",
+      "ig": "Biko belata ọnụ ahịa",
+      "audio": {
+        "pcm": "/audio/shopping/reduce_price_pcm.mp3",
+        "yo": "/audio/shopping/reduce_price_yo.mp3",
+        "ig": "/audio/shopping/reduce_price_ig.mp3"
+      },
+      "context": "Polite way to ask for discount"
+    },
+    {
+      "id": 4,
+      "en": "I cannot afford that",
+      "pcm": "I no fit pay am",
+      "yo": "N ko le san be",
+      "ig": "Enweghị m ike ịkwụ ya",
+      "audio": {
+        "pcm": "/audio/shopping/cannot_afford_pcm.mp3",
+        "yo": "/audio/shopping/cannot_afford_yo.mp3",
+        "ig": "/audio/shopping/cannot_afford_ig.mp3"
+      }
+    },
+    {
+      "id": 5,
+      "en": "What is your last price?",
+      "pcm": "Wetin be your last price?",
+      "yo": "Kini iye to kere ju?",
+      "ig": "Kedụ ọnụ ahịa gị ikpeazụ?",
+      "audio": {
+        "pcm": "/audio/shopping/last_price_pcm.mp3",
+        "yo": "/audio/shopping/last_price_yo.mp3",
+        "ig": "/audio/shopping/last_price_ig.mp3"
+      },
+      "context": "Final bargaining phrase"
+    },
+    {
+      "id": 6,
+      "en": "I will buy it",
+      "pcm": "I go buy am",
+      "yo": "Ma ra a",
+      "ig": "Aga m azụta ya",
+      "audio": {
+        "pcm": "/audio/shopping/will_buy_pcm.mp3",
+        "yo": "/audio/shopping/will_buy_yo.mp3",
+        "ig": "/audio/shopping/will_buy_ig.mp3"
+      }
+    },
+    {
+      "id": 7,
+      "en": "I do not want it",
+      "pcm": "I no want am",
+      "yo": "N ko fe e",
+      "ig": "Achọghị m ya",
+      "audio": {
+        "pcm": "/audio/shopping/dont_want_pcm.mp3",
+        "yo": "/audio/shopping/dont_want_yo.mp3",
+        "ig": "/audio/shopping/dont_want_ig.mp3"
+      }
+    },
+    {
+      "id": 8,
+      "en": "Do you have a bigger size?",
+      "pcm": "You get big size?",
+      "yo": "Ṣe o ni ti o tobi ju eyi lo?",
+      "ig": "Ị nwere nke buru ibu karịa?",
+      "audio": {
+        "pcm": "/audio/shopping/bigger_size_pcm.mp3",
+        "yo": "/audio/shopping/bigger_size_yo.mp3",
+        "ig": "/audio/shopping/bigger_size_ig.mp3"
+      }
+    },
+    {
+      "id": 9,
+      "en": "Do you have a smaller size?",
+      "pcm": "You get small size?",
+      "yo": "Ṣe o ni ti o kere ju eyi lo?",
+      "ig": "Ị nwere nke pere mpe karịa?",
+      "audio": {
+        "pcm": "/audio/shopping/smaller_size_pcm.mp3",
+        "yo": "/audio/shopping/smaller_size_yo.mp3",
+        "ig": "/audio/shopping/smaller_size_ig.mp3"
+      }
+    },
+    {
+      "id": 10,
+      "en": "Can I see that one?",
+      "pcm": "Make I see dat one",
+      "yo": "Ṣe mo le wo iyẹn?",
+      "ig": "Enwere m ike ịhụ nke ahụ?",
+      "audio": {
+        "pcm": "/audio/shopping/can_see_pcm.mp3",
+        "yo": "/audio/shopping/can_see_yo.mp3",
+        "ig": "/audio/shopping/can_see_ig.mp3"
+      }
+    },
+    {
+      "id": 11,
+      "en": "What colors do you have?",
+      "pcm": "Wetin color you get?",
+      "yo": "Awọ wo ni o ni?",
+      "ig": "Kedụ ụcha ị nwere?",
+      "audio": {
+        "pcm": "/audio/shopping/what_colors_pcm.mp3",
+        "yo": "/audio/shopping/what_colors_yo.mp3",
+        "ig": "/audio/shopping/what_colors_ig.mp3"
+      }
+    },
+    {
+      "id": 12,
+      "en": "I am just looking",
+      "pcm": "I just dey look around",
+      "yo": "Mo kan n wo ni",
+      "ig": "Anaghị m achọ ịzụta ugbu a",
+      "audio": {
+        "pcm": "/audio/shopping/just_looking_pcm.mp3",
+        "yo": "/audio/shopping/just_looking_yo.mp3",
+        "ig": "/audio/shopping/just_looking_ig.mp3"
+      },
+      "context": "To avoid aggressive sellers"
+    },
+    {
+      "id": 13,
+      "en": "Give me a discount",
+      "pcm": "Boss abeg give me discount",
+      "yo": "Jowo fun mi ni owo dinku",
+      "ig": "Biko nye m mbelata ọnụ ahịa",
+      "audio": {
+        "pcm": "/audio/shopping/give_discount_pcm.mp3",
+        "yo": "/audio/shopping/give_discount_yo.mp3",
+        "ig": "/audio/shopping/give_discount_ig.mp3"
+      },
+      "context": "Call them 'boss' or 'oga' for respect"
+    }
+  ]
+}

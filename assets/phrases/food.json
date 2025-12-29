@@ -1,0 +1,164 @@
+{
+  "category": "food",
+  "description": "Ordering food and eating out in Nigerian restaurants",
+  "phrases": [
+    {
+      "id": 1,
+      "en": "I am hungry",
+      "pcm": "Hungry dey catch me",
+      "yo": "Ebi n pa mi",
+      "ig": "Agụụ na-agụ m",
+      "audio": {
+        "pcm": "/audio/food/i_am_hungry_pcm.mp3",
+        "yo": "/audio/food/i_am_hungry_yo.mp3",
+        "ig": "/audio/food/i_am_hungry_ig.mp3"
+      }
+    },
+    {
+      "id": 2,
+      "en": "What food do you have?",
+      "pcm": "Wetin food you get?",
+      "yo": "Ounjẹ wo ni o ni?",
+      "ig": "Kedụ nri ị nwere?",
+      "audio": {
+        "pcm": "/audio/food/what_food_pcm.mp3",
+        "yo": "/audio/food/what_food_yo.mp3",
+        "ig": "/audio/food/what_food_ig.mp3"
+      }
+    },
+    {
+      "id": 3,
+      "en": "I want rice and stew",
+      "pcm": "I want rice and stew",
+      "yo": "Mo fe iresi ati obe",
+      "ig": "Achọrọ m osikapa na ofe",
+      "audio": {
+        "pcm": "/audio/food/want_rice_pcm.mp3",
+        "yo": "/audio/food/want_rice_yo.mp3",
+        "ig": "/audio/food/want_rice_ig.mp3"
+      }
+    },
+    {
+      "id": 4,
+      "en": "Give me water",
+      "pcm": "Give me water",
+      "yo": "Fun mi ni omi",
+      "ig": "Nye m mmiri",
+      "audio": {
+        "pcm": "/audio/food/give_water_pcm.mp3",
+        "yo": "/audio/food/give_water_yo.mp3",
+        "ig": "/audio/food/give_water_ig.mp3"
+      }
+    },
+    {
+      "id": 5,
+      "en": "Is the food spicy?",
+      "pcm": "The food dey pepper?",
+      "yo": "Ṣe ounjẹ naa ta?",
+      "ig": "Nri ahụ ọ na-esi ike?",
+      "audio": {
+        "pcm": "/audio/food/is_spicy_pcm.mp3",
+        "yo": "/audio/food/is_spicy_yo.mp3",
+        "ig": "/audio/food/is_spicy_ig.mp3"
+      }
+    },
+    {
+      "id": 6,
+      "en": "The food is delicious",
+      "pcm": "The food sweet well well",
+      "yo": "Ounjẹ naa dun pupọ",
+      "ig": "Nri ahụ dị ụtọ",
+      "audio": {
+        "pcm": "/audio/food/food_delicious_pcm.mp3",
+        "yo": "/audio/food/food_delicious_yo.mp3",
+        "ig": "/audio/food/food_delicious_ig.mp3"
+      }
+    },
+    {
+      "id": 7,
+      "en": "I am full",
+      "pcm": "I don belleful",
+      "yo": "O ti to mi",
+      "ig": "Afọ ejuola m",
+      "audio": {
+        "pcm": "/audio/food/i_am_full_pcm.mp3",
+        "yo": "/audio/food/i_am_full_yo.mp3",
+        "ig": "/audio/food/i_am_full_ig.mp3"
+      }
+    },
+    {
+      "id": 8,
+      "en": "How much is the food?",
+      "pcm": "How much be the food?",
+      "yo": "Elo ni ounjẹ naa?",
+      "ig": "Ego ole ka nri ahụ bụ?",
+      "audio": {
+        "pcm": "/audio/food/how_much_food_pcm.mp3",
+        "yo": "/audio/food/how_much_food_yo.mp3",
+        "ig": "/audio/food/how_much_food_ig.mp3"
+      }
+    },
+    {
+      "id": 9,
+      "en": "Do you have Jollof rice?",
+      "pcm": "You get Jollof?",
+      "yo": "Ṣe o ni iresi jollof?",
+      "ig": "Ị nwere Jollof rice?",
+      "audio": {
+        "pcm": "/audio/food/have_jollof_pcm.mp3",
+        "yo": "/audio/food/have_jollof_yo.mp3",
+        "ig": "/audio/food/have_jollof_ig.mp3"
+      },
+      "context": "Jollof rice is a Nigerian staple"
+    },
+    {
+      "id": 10,
+      "en": "I want meat",
+      "pcm": "I want meat",
+      "yo": "Mo fe ẹran",
+      "ig": "Achọrọ m anụ",
+      "audio": {
+        "pcm": "/audio/food/want_meat_pcm.mp3",
+        "yo": "/audio/food/want_meat_yo.mp3",
+        "ig": "/audio/food/want_meat_ig.mp3"
+      }
+    },
+    {
+      "id": 11,
+      "en": "I want fish",
+      "pcm": "I want fish",
+      "yo": "Mo fe eja",
+      "ig": "Achọrọ m azụ",
+      "audio": {
+        "pcm": "/audio/food/want_fish_pcm.mp3",
+        "yo": "/audio/food/want_fish_yo.mp3",
+        "ig": "/audio/food/want_fish_ig.mp3"
+      }
+    },
+    {
+      "id": 12,
+      "en": "No pepper please",
+      "pcm": "Abeg no put pepper",
+      "yo": "Jowo ma fi ata si i",
+      "ig": "Biko etinyela ose",
+      "audio": {
+        "pcm": "/audio/food/no_pepper_pcm.mp3",
+        "yo": "/audio/food/no_pepper_yo.mp3",
+        "ig": "/audio/food/no_pepper_ig.mp3"
+      },
+      "context": "Important for foreigners not used to spicy food"
+    },
+    {
+      "id": 13,
+      "en": "Can I have the bill?",
+      "pcm": "Bring my bill",
+      "yo": "Ṣe mo le gba iwe owo mi?",
+      "ig": "Enwere m ike ịnweta ụgwọ m?",
+      "audio": {
+        "pcm": "/audio/food/have_bill_pcm.mp3",
+        "yo": "/audio/food/have_bill_yo.mp3",
+        "ig": "/audio/food/have_bill_ig.mp3"
+      }
+    }
+  ]
+}

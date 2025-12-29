@@ -1,0 +1,151 @@
+{
+  "category": "directions",
+  "description": "Getting around and asking for directions in Nigerian cities",
+  "phrases": [
+    {
+      "id": 1,
+      "en": "Where is the bathroom?",
+      "pcm": "Where be toilet?",
+      "yo": "Nibo ni ile ìgbọ̀nsẹ̀ wa?",
+      "ig": "Ebee ka ụlọ mposi dị?",
+      "audio": {
+        "pcm": "/audio/directions/where_bathroom_pcm.mp3",
+        "yo": "/audio/directions/where_bathroom_yo.mp3",
+        "ig": "/audio/directions/where_bathroom_ig.mp3"
+      }
+    },
+    {
+      "id": 2,
+      "en": "How do I get to the market?",
+      "pcm": "How I go reach market?",
+      "yo": "Bawo ni ma ṣe de ọja?",
+      "ig": "Kedụ ka m ga-esi gaa ahịa?",
+      "audio": {
+        "pcm": "/audio/directions/get_to_market_pcm.mp3",
+        "yo": "/audio/directions/get_to_market_yo.mp3",
+        "ig": "/audio/directions/get_to_market_ig.mp3"
+      }
+    },
+    {
+      "id": 3,
+      "en": "Is it far from here?",
+      "pcm": "E far from here?",
+      "yo": "Ṣe o jinna si ibi yi?",
+      "ig": "Ọ dị anya site ebe a?",
+      "audio": {
+        "pcm": "/audio/directions/is_far_pcm.mp3",
+        "yo": "/audio/directions/is_far_yo.mp3",
+        "ig": "/audio/directions/is_far_ig.mp3"
+      }
+    },
+    {
+      "id": 4,
+      "en": "Can you show me the way?",
+      "pcm": "You fit show me the way?",
+      "yo": "Ṣe o le fi ọna han mi?",
+      "ig": "Ị nwere ike igosi m ụzọ?",
+      "audio": {
+        "pcm": "/audio/directions/show_way_pcm.mp3",
+        "yo": "/audio/directions/show_way_yo.mp3",
+        "ig": "/audio/directions/show_way_ig.mp3"
+      }
+    },
+    {
+      "id": 5,
+      "en": "Turn left",
+      "pcm": "Turn left",
+      "yo": "Yipada si osi",
+      "ig": "Tụgharịa n'aka ekpe",
+      "audio": {
+        "pcm": "/audio/directions/turn_left_pcm.mp3",
+        "yo": "/audio/directions/turn_left_yo.mp3",
+        "ig": "/audio/directions/turn_left_ig.mp3"
+      }
+    },
+    {
+      "id": 6,
+      "en": "Turn right",
+      "pcm": "Turn right",
+      "yo": "Yipada si ọtun",
+      "ig": "Tụgharịa n'aka nri",
+      "audio": {
+        "pcm": "/audio/directions/turn_right_pcm.mp3",
+        "yo": "/audio/directions/turn_right_yo.mp3",
+        "ig": "/audio/directions/turn_right_ig.mp3"
+      }
+    },
+    {
+      "id": 7,
+      "en": "Go straight",
+      "pcm": "Go straight",
+      "yo": "Lo taara",
+      "ig": "Gaa n'ihu",
+      "audio": {
+        "pcm": "/audio/directions/go_straight_pcm.mp3",
+        "yo": "/audio/directions/go_straight_yo.mp3",
+        "ig": "/audio/directions/go_straight_ig.mp3"
+      }
+    },
+    {
+      "id": 8,
+      "en": "I am lost",
+      "pcm": "I don lost",
+      "yo": "Mo ti sọnu",
+      "ig": "Afufuola m ụzọ",
+      "audio": {
+        "pcm": "/audio/directions/i_am_lost_pcm.mp3",
+        "yo": "/audio/directions/i_am_lost_yo.mp3",
+        "ig": "/audio/directions/i_am_lost_ig.mp3"
+      }
+    },
+    {
+      "id": 9,
+      "en": "Where is the bus stop?",
+      "pcm": "Where be bus stop?",
+      "yo": "Nibo ni ibudo ọkọ wa?",
+      "ig": "/audio/directions/where_bus_stop_ig.mp3",
+      "audio": {
+        "pcm": "/audio/directions/where_bus_stop_pcm.mp3",
+        "yo": "/audio/directions/where_bus_stop_yo.mp3",
+        "ig": "Ebee ka ebe ụgbọ ala kwụsịrị dị?"
+      }
+    },
+    {
+      "id": 10,
+      "en": "Take me to this address",
+      "pcm": "Carry me go this address",
+      "yo": "Mu mi lọ si adirẹsi yi",
+      "ig": "Buru m gaa adreesị a",
+      "audio": {
+        "pcm": "/audio/directions/take_address_pcm.mp3",
+        "yo": "/audio/directions/take_address_yo.mp3",
+        "ig": "/audio/directions/take_address_ig.mp3"
+      },
+      "context": "For taxi/okada riders"
+    },
+    {
+      "id": 11,
+      "en": "Stop here",
+      "pcm": "Stop here",
+      "yo": "Duro nibi",
+      "ig": "Kwụsị ebe a",
+      "audio": {
+        "pcm": "/audio/directions/stop_here_pcm.mp3",
+        "yo": "/audio/directions/stop_here_yo.mp3",
+        "ig": "/audio/directions/stop_here_ig.mp3"
+      }
+    },
+    {
+      "id": 12,
+      "en": "Wait for me",
+      "pcm": "Wait for me",
+      "yo": "Duro de mi",
+      "ig": "Chere m",
+      "audio": {
+        "pcm": "/audio/directions/wait_for_me_pcm.mp3",
+        "yo": "/audio/directions/wait_for_me_yo.mp3",
+        "ig": "/audio/directions/wait_for_me_ig.mp3"
+      }
+    }
+  ]
+}

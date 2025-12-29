@@ -1,0 +1,19 @@
+# Python dependencies for PidginTranslator tools
+
+# Audio generation
+gtts==2.5.1              # Google Text-to-Speech
+pydub==0.25.1            # Audio manipulation
+requests==2.31.0         # HTTP requests for APIs
+
+# Optional: Premium TTS services
+# elevenlabs==0.2.27     # ElevenLabs API (high quality)
+# azure-cognitiveservices-speech==1.32.1  # Azure TTS
+
+# Audio validation
+mutagen==1.47.0          # Audio metadata reading
+librosa==0.10.1          # Audio analysis
+
+# Utilities
+colorama==0.4.6          # Colored terminal output
+tqdm==4.66.1             # Progress bars
+python-dotenv==1.0.0     # Environment variables

@@ -1,0 +1,150 @@
+{
+  "category": "greetings",
+  "description": "Common greetings and pleasantries in Nigerian context",
+  "phrases": [
+    {
+      "id": 1,
+      "en": "Good morning",
+      "pcm": "Gud mornin",
+      "yo": "E kaaro",
+      "ig": "Ụtụtụ ọma",
+      "audio": {
+        "pcm": "/audio/greetings/good_morning_pcm.mp3",
+        "yo": "/audio/greetings/good_morning_yo.mp3",
+        "ig": "/audio/greetings/good_morning_ig.mp3"
+      }
+    },
+    {
+      "id": 2,
+      "en": "Good afternoon",
+      "pcm": "Gud afternoon",
+      "yo": "E kaasan",
+      "ig": "Ehihie ọma",
+      "audio": {
+        "pcm": "/audio/greetings/good_afternoon_pcm.mp3",
+        "yo": "/audio/greetings/good_afternoon_yo.mp3",
+        "ig": "/audio/greetings/good_afternoon_ig.mp3"
+      }
+    },
+    {
+      "id": 3,
+      "en": "Good evening",
+      "pcm": "Gud evening",
+      "yo": "E kaale",
+      "ig": "Mgbede ọma",
+      "audio": {
+        "pcm": "/audio/greetings/good_evening_pcm.mp3",
+        "yo": "/audio/greetings/good_evening_yo.mp3",
+        "ig": "/audio/greetings/good_evening_ig.mp3"
+      }
+    },
+    {
+      "id": 4,
+      "en": "How are you?",
+      "pcm": "How you dey?",
+      "yo": "Bawo ni?",
+      "ig": "Kedu ka ị mere?",
+      "audio": {
+        "pcm": "/audio/greetings/how_are_you_pcm.mp3",
+        "yo": "/audio/greetings/how_are_you_yo.mp3",
+        "ig": "/audio/greetings/how_are_you_ig.mp3"
+      }
+    },
+    {
+      "id": 5,
+      "en": "I am fine",
+      "pcm": "I dey fine",
+      "yo": "Daadaa ni",
+      "ig": "Adị m mma",
+      "audio": {
+        "pcm": "/audio/greetings/i_am_fine_pcm.mp3",
+        "yo": "/audio/greetings/i_am_fine_yo.mp3",
+        "ig": "/audio/greetings/i_am_fine_ig.mp3"
+      }
+    },
+    {
+      "id": 6,
+      "en": "Thank you",
+      "pcm": "Tank you",
+      "yo": "E se",
+      "ig": "Daalụ",
+      "audio": {
+        "pcm": "/audio/greetings/thank_you_pcm.mp3",
+        "yo": "/audio/greetings/thank_you_yo.mp3",
+        "ig": "/audio/greetings/thank_you_ig.mp3"
+      }
+    },
+    {
+      "id": 7,
+      "en": "You are welcome",
+      "pcm": "No wahala",
+      "yo": "O se",
+      "ig": "Ọ dị mma",
+      "audio": {
+        "pcm": "/audio/greetings/you_welcome_pcm.mp3",
+        "yo": "/audio/greetings/you_welcome_yo.mp3",
+        "ig": "/audio/greetings/you_welcome_ig.mp3"
+      }
+    },
+    {
+      "id": 8,
+      "en": "What is your name?",
+      "pcm": "Wetin be your name?",
+      "yo": "Kini oruko re?",
+      "ig": "Kedụ aha gị?",
+      "audio": {
+        "pcm": "/audio/greetings/what_is_name_pcm.mp3",
+        "yo": "/audio/greetings/what_is_name_yo.mp3",
+        "ig": "/audio/greetings/what_is_name_ig.mp3"
+      }
+    },
+    {
+      "id": 9,
+      "en": "My name is...",
+      "pcm": "My name na...",
+      "yo": "Oruko mi ni...",
+      "ig": "Aha m bụ...",
+      "audio": {
+        "pcm": "/audio/greetings/my_name_is_pcm.mp3",
+        "yo": "/audio/greetings/my_name_is_yo.mp3",
+        "ig": "/audio/greetings/my_name_is_ig.mp3"
+      }
+    },
+    {
+      "id": 10,
+      "en": "Nice to meet you",
+      "pcm": "I happy to meet you",
+      "yo": "Inu mi dun lati ri e",
+      "ig": "Obi dị m ụtọ ịhụ gị",
+      "audio": {
+        "pcm": "/audio/greetings/nice_meet_pcm.mp3",
+        "yo": "/audio/greetings/nice_meet_yo.mp3",
+        "ig": "/audio/greetings/nice_meet_ig.mp3"
+      }
+    },
+    {
+      "id": 11,
+      "en": "Goodbye",
+      "pcm": "I dey go",
+      "yo": "O dabo",
+      "ig": "Ka ọ dị",
+      "audio": {
+        "pcm": "/audio/greetings/goodbye_pcm.mp3",
+        "yo": "/audio/greetings/goodbye_yo.mp3",
+        "ig": "/audio/greetings/goodbye_ig.mp3"
+      }
+    },
+    {
+      "id": 12,
+      "en": "See you later",
+      "pcm": "See you layta",
+      "yo": "Ma a ri e laipe",
+      "ig": "Ka e mesịa",
+      "audio": {
+        "pcm": "/audio/greetings/see_later_pcm.mp3",
+        "yo": "/audio/greetings/see_later_yo.mp3",
+        "ig": "/audio/greetings/see_later_ig.mp3"
+      }
+    }
+  ]
+}
