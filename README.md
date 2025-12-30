@@ -19,14 +19,15 @@ Tourists, expats, and even Nigerians traveling between language regions need som
 ## Hardware Design
 
 ### 3D Enclosure
-Designed in OpenSCAD for 3D printing.
+
 ![Case Design](hardware/case/Full-Body-Design.png)
 
 ### PCB Layout
-Custom PCB designed in KiCad.
+
 ![PCB Design](hardware/pcb/PidginTranslator-Pcb-Design.png)
 
 ### Schematics
+
 ![Schematics](hardware/schematics/PidginTranslator-Sch-Design.png)
 
 ## Features
@@ -80,7 +81,3 @@ PidginTranslator/
 ## License
 
 MIT License - See [LICENSE](LICENSE) file
-
-## Contact
-
-Building this as a high school project for Hack Club Blueprint.
